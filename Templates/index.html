@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📰 Fake News Detection System</h1>
+    <p class="subtitle">AI-powered news verification using Machine Learning</p>
+
+    <form method="POST">
+        <textarea name="news" placeholder="Paste news article here..." required></textarea>
+        <button type="submit">Check News</button>
+    </form>
+
+    {% if prediction %}
+        <div class="result {{ 'real' if prediction=='REAL NEWS' else 'fake' }}">
+            {{ prediction }}
+        </div>
+    {% endif %}
+</div>
+
+<footer>
+    <p>Developed by KALYANY NADIKUDA | ML Project</p>
+</footer>
+
+</body>
+</html>

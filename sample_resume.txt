@@ -1,0 +1,31 @@
+Name: Kalyan Venkateshwar
+Email: kalyan@email.com
+Phone: 9XXXXXXXXX
+
+Career Objective:
+Aspiring AIML engineer with strong interest in machine learning,
+natural language processing, and Python development.
+
+Technical Skills:
+- Python
+- Machine Learning
+- NLP
+- Flask
+- Pandas
+- Scikit-learn
+- SQL
+
+Projects:
+1. Fake News Detection using Machine Learning
+   - Built a text classification system using NLP techniques
+   - Used TF-IDF and machine learning models
+
+2. Intelligent Recruitment Assistant
+   - Developed an ML and NLP based web application
+   - Compared resumes with job descriptions to make hiring decisions
+
+Education:
+B.Tech in Artificial Intelligence and Machine Learning
+
+Declaration:
+I hereby declare that the above information is true to the best of my knowledge.
